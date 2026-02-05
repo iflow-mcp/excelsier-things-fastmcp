@@ -1,9 +1,9 @@
 [project]
-name = "things3-enhanced-mcp"
+name = "iflow-mcp_excelsier-things3-enhanced-mcp"
 version = "1.0.0"
 description = "Enhanced FastMCP server for Things 3 app integration with Claude Desktop and Windsurf - featuring reliability improvements, caching, and AppleScript bridge"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 license = {text = "MIT License"}
 authors = [
     {name = "Yaroslav Krempovych", email = "51231325+excelsior@users.noreply.github.com"},
@@ -14,6 +14,7 @@ classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: End Users/Desktop",
     "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Topic :: Utilities",
     "Topic :: Office/Business :: Scheduling",
@@ -27,12 +28,12 @@ dependencies = [
 ]
 
 [project.scripts]
-things3-enhanced-mcp = "src.things_mcp.fast_server:run_things_mcp_server"
+iflow-mcp_excelsier-things3-enhanced-mcp = "things_mcp.fast_server:run_things_mcp_server"
 
 [project.urls]
-"Homepage" = "https://github.com/excelsier/things-fastmcp"
-"Bug Tracker" = "https://github.com/excelsier/things-fastmcp/issues"
-"Documentation" = "https://github.com/excelsier/things-fastmcp#readme"
+"Homepage" = "https://github.com/iflow-mcp/excelsier-things-fastmcp"
+"Bug Tracker" = "https://github.com/iflow-mcp/excelsier-things-fastmcp/issues"
+"Documentation" = "https://github.com/iflow-mcp/excelsier-things-fastmcp#readme"
 
 [build-system]
 requires = ["hatchling"]
